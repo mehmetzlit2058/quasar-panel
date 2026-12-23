@@ -1,0 +1,1 @@
+export const template = `<div class="quasar-chess-cards"></div>`;
